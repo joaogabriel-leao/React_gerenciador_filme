@@ -1,0 +1,3 @@
+Um projeto React criado para treinar conceitos básicos fundamentais como componentização, estado(useState) renderizaçao condicional,props, React router, e interação do usuário através do formulário.
+
+Essa aplicação básica permite adicionar filmes a uma lista e exibi-los na tela, junto com botões para excluir e editar(em desenvolvimento). Inclui apenas uma rota, usada para apenas praticar o uso do React Router.
